@@ -1,4 +1,4 @@
-# Bless 한글패치
+# Bless 〜close your eyes, open your mind.〜 한글패치
 
 『もぎたてバジル』을 설치하고 나면 게임이 두 개 보입니다.
 오늘 찾아오신 쪽은 아마도 **Bless**겠지요. 반갑습니다.
@@ -7,10 +7,17 @@
 대사와 선택지, 게임 속 이미지의 문구, 오프닝과 엔딩 영상을 한국어로 옮겼습니다.
 함께 수록된 [『21 -TwoOne-』](https://github.com/mikadofather-arch/TwoOne-KoreanPatch)에는 이 패치가 적용되지 않습니다.
 
-## 배포 일시 중단
+## 다운로드
 
-게임 시작 시 AI 번역과 제작 도구 사용을 안내하는 화면을 추가하고 있습니다.
-1.0.0 설치 파일은 잠시 내려두었습니다. 수정본은 [GitHub Releases](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases)에서 안내하겠습니다.
+[한글패치 1.0.1 설치 파일 받기](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases/download/v1.0.1/Bless-KO-1.0.1.exe) · [SHA-256 확인](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases/download/v1.0.1/SHA256SUMS.txt) · [릴리스 내역](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases)
+
+설치 파일은 `Bless-KO-1.0.1.exe`입니다.
+GitHub의 **Code → Download ZIP**에는 설치 파일이 없습니다. Python을 따로 설치할 필요가 없습니다.
+
+설치 파일의 SHA-256은 `b1b749df502d0d2e28373aa0e109afc4522f30a532847d6e9a0a09dd7facce83`입니다.
+현재 설치 파일은 코드 서명되지 않았습니다.
+
+**1.0.0 사용자**는 세이브와 설정을 백업하고 Windows 설정에서 기존 패치를 제거한 뒤 1.0.1을 설치해 주세요.
 
 ## 플레이 화면
 
@@ -27,7 +34,7 @@ Windows 11에서 한글패치 1.0.0으로 직접 플레이한 화면입니다. �
 - 대상 환경은 Windows 11 x64입니다. 기준 원본은 DLsite판 『もぎたてバジル』에 수록된 일본어판 『Bless』입니다. 설치기가 지원 판본과 필요한 파일을 확인합니다.
 - 정식으로 구입해 설치한 게임이 필요합니다. 패치에는 원본 게임이 들어 있지 않습니다.
 - 패치는 원본을 읽어 한국어 파일을 별도로 만듭니다. **실행할 때도 원본이 필요하므로 설치 후 게임 폴더를 옮기거나 삭제하지 마세요.**
-- 번역과 검수에 AI 도구를 활용했습니다. 오역이나 글자가 잘리는 곳을 발견하시면 알려 주세요.
+- 번역과 검수, 패치 제작에 AI를 활용했습니다. 오역이나 글자가 잘리는 곳을 발견하시면 알려 주세요.
 
 ## 설치와 실행
 
@@ -36,6 +43,8 @@ Windows 11에서 한글패치 1.0.0으로 직접 플레이한 화면입니다. �
 3. 일반 사용자로 설치 파일을 실행하고 일본어판 게임 폴더에서 **Bless.EXE**를 선택합니다. 예를 들어 `C:\もぎたてバジル\Bless\Bless.EXE`입니다.
 4. 화면에 표시되는 원본 경로를 확인하고 **예**를 누릅니다. 원본 파일 659개를 검사하고 한국어 자료를 만드는 데 몇 분이 걸립니다.
 5. 설치가 끝나면 시작 메뉴에서 **Bless 한글패치**를 열고 **게임 실행**을 누릅니다. 원래의 `Bless.EXE`를 직접 열면 일본어판이 실행됩니다.
+
+1.0.1부터 게임을 시작할 때마다 타이틀 전에 **AI 번역 패치 안내**가 표시됩니다. 3초 뒤부터 Enter, 스페이스바 또는 마우스 왼쪽 버튼으로 넘길 수 있습니다. 입력하지 않으면 8초 뒤 자동으로 넘어갑니다.
 
 파일이 없거나 손상됐다는 메시지가 표시되면 안내된 파일 이름을 확인해 주세요.
 `CG`, `scr`, `mov`, `bgm`, `se` 폴더가 모두 필요합니다. 구입한 원본을 복원한 뒤 다시 시도하세요.
