@@ -17,6 +17,16 @@ GitHub의 **Code → Download ZIP**에는 설치 파일이 없습니다. Python�
 설치 파일의 SHA-256은 `940e43191fe6af700edf9fef939dbe822ffdf652bdb90c9cfdf7aaeb0bfe9369`입니다.
 현재 설치 파일은 코드 서명되지 않았습니다.
 
+## 플레이 화면
+
+| 타이틀 | 프롤로그 |
+| --- | --- |
+| ![바다를 배경으로 한 Bless 타이틀 화면](assets/screenshots/01-title.png) | ![카페에서 카렌과 나누는 한국어 대화](assets/screenshots/02-dialogue.png) |
+
+[프롤로그 플레이](https://youtu.be/2q0br1EG4eQ) · [오프닝 · 한·일 자막](https://youtu.be/BE0ax2KPnlM) · [엔딩 · 한·일 자막 (스포일러 주의)](https://youtu.be/dvj9hVY9uJc)
+
+Windows 11에서 한글패치 1.0.0으로 직접 플레이한 화면입니다. 프롤로그 영상은 타이틀부터 오프닝 직전까지 이어집니다.
+
 ## 이용 전 확인
 
 - 대상 환경은 Windows 11 x64입니다. 기준 원본은 DLsite판 『もぎたてバジル』에 수록된 일본어판 『Bless』입니다. 설치기가 지원 판본과 필요한 파일을 확인합니다.
