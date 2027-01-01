@@ -7,15 +7,10 @@
 대사와 선택지, 게임 속 이미지의 문구, 오프닝과 엔딩 영상을 한국어로 옮겼습니다.
 함께 수록된 [『21 -TwoOne-』](https://github.com/mikadofather-arch/TwoOne-KoreanPatch)에는 이 패치가 적용되지 않습니다.
 
-## 다운로드
+## 배포 일시 중단
 
-[한글패치 1.0.0 설치 파일 받기](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases/download/v1.0.0/Bless-KO-1.0.0.exe) · [SHA-256 확인](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases/download/v1.0.0/SHA256SUMS.txt) · [릴리스 내역](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases)
-
-설치 파일은 `Bless-KO-1.0.0.exe`입니다.
-GitHub의 **Code → Download ZIP**에는 설치 파일이 없습니다. Python을 따로 설치할 필요가 없습니다.
-
-설치 파일의 SHA-256은 `940e43191fe6af700edf9fef939dbe822ffdf652bdb90c9cfdf7aaeb0bfe9369`입니다.
-현재 설치 파일은 코드 서명되지 않았습니다.
+게임 시작 시 AI 번역과 제작 도구 사용을 안내하는 화면을 추가하고 있습니다.
+1.0.0 설치 파일은 잠시 내려두었습니다. 수정본은 [GitHub Releases](https://github.com/mikadofather-arch/Bless-KoreanPatch/releases)에서 안내하겠습니다.
 
 ## 플레이 화면
 
